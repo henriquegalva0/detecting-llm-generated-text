@@ -1,0 +1,22 @@
+{
+  "impressao_digital_dataset": "9506e6b991092e66",
+  "impressao_digital_splits": "04d98d10612a30a2",
+  "seed": 42,
+  "protocolo_A": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "protocolo_B_val": 0.15,
+  "estratificado_por": "domain",
+  "unidade_de_sorteio": "qid",
+  "ordem_de_sorteio": "sha256(seed|split|esquema|qid)",
+  "esquemas": [
+    "A",
+    "B_reddit_eli5",
+    "B_open_qa",
+    "B_wiki_csai",
+    "B_medicine",
+    "B_finance"
+  ]
+}
